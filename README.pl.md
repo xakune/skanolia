@@ -9,7 +9,7 @@
 
 Skanolia zamienia papierowe dokumenty w pliki PDF z wyszukiwaniem. Skany zostają na Twoim dysku. W domu i w firmie korzystasz z programu bezpłatnie, bez reklam i zakładania konta.
 
-> **Skanolia 1.0.1 Public Preview** · Windows x64 · Instalatory będą dostępne po publikacji.
+> **Skanolia 1.0.1 Public Preview** · **[Pobierz dla Windows x64](https://github.com/xakune/skanolia/releases/tag/v1.0.1)**
 
 ### 01　Zeskanuj umowę najmu
 
@@ -60,7 +60,7 @@ Nie zakładasz konta i nie podajesz hasła administratora.
 
 **Instalatory EXE i MSI nie mają podpisu cyfrowego. Windows może wyświetlić ostrzeżenie o nieznanym wydawcy.** Przed otwarciem pliku [sprawdź sumę SHA-256](SECURITY.pl.md#czy-to-właściwy-plik). Suma pozwala porównać zawartość pliku. Nie potwierdza tożsamości wydawcy. Jeśli wynik się różni, Windows blokuje instalację lub masz wątpliwości, przerwij instalację. Nie wyłączaj zabezpieczeń.
 
-1. Pobierz `Skanolia-Setup.exe` z [listy wydań](https://github.com/xakune/skanolia/releases).
+1. Pobierz `Skanolia-Setup.exe` z [listy wydań](https://github.com/xakune/skanolia/releases/tag/v1.0.1).
 2. Otwórz plik i kliknij „Zainstaluj”.
 3. Przeczytaj warunki. Możesz zapisać kopię. Jeśli się zgadzasz, zaznacz pole akceptacji i kliknij **Kontynuuj**.
 4. Znajdź Skanolię w menu Start.

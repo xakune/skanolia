@@ -9,7 +9,7 @@
 
 Skanolia turns paper into searchable PDFs. Your scans stay on your computer. Free for personal and business use, with no ads or account required.
 
-> **Skanolia 1.0.1 Public Preview** · Windows x64 · Installers will appear here after publication.
+> **Skanolia 1.0.1 Public Preview** · **[Download for Windows x64](https://github.com/xakune/skanolia/releases/tag/v1.0.1)**
 
 ### 01　Scan a rental agreement
 
@@ -60,7 +60,7 @@ You don't need an account or an administrator password.
 
 **The EXE and MSI installers are unsigned. Windows may show an unknown publisher warning.** Before opening a file, [verify its SHA-256 checksum](SECURITY.md#is-the-file-the-real-one). A checksum lets you compare file contents. It does not authenticate the publisher. Stop if the values differ, Windows blocks the installation or you are unsure. Keep security features enabled.
 
-1. Download `Skanolia-Setup.exe` from [Releases](https://github.com/xakune/skanolia/releases).
+1. Download `Skanolia-Setup.exe` from [Releases](https://github.com/xakune/skanolia/releases/tag/v1.0.1).
 2. Open the file and click “Install”.
 3. Read the terms. You can save a copy. If you agree, select the checkbox and click **Continue**.
 4. Find Skanolia in the Start menu.

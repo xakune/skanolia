@@ -9,7 +9,7 @@
 
 Skanolia erstellt durchsuchbare PDFs. Ihre Scans bleiben auf Ihrem PC. Kostenlos für Privatpersonen und Unternehmen, ohne Werbung und ohne Konto.
 
-> **Skanolia 1.0.1 Public Preview** · Windows x64 · Die Installationsdateien folgen nach der Veröffentlichung.
+> **Skanolia 1.0.1 Public Preview** · **[Für Windows x64 herunterladen](https://github.com/xakune/skanolia/releases/tag/v1.0.1)**
 
 ### 01　Mietvertrag scannen
 
@@ -60,7 +60,7 @@ Sie brauchen kein Konto und kein Administratorkennwort. Das Programm spricht Deu
 
 **Die EXE- und MSI-Installationsdateien haben keine digitale Signatur. Windows kann vor einem unbekannten Herausgeber warnen.** Vor dem Öffnen [prüfen Sie die SHA-256-Prüfsumme](SECURITY.md#is-the-file-the-real-one). Die Prüfsumme bestätigt nicht die Identität des Herausgebers. Brechen Sie bei einer Abweichung, einer Sperre durch Windows oder bei Unsicherheit ab. Lassen Sie die Schutzfunktionen aktiviert.
 
-1. Laden Sie `Skanolia-Setup.exe` von der [Seite mit den Versionen](https://github.com/xakune/skanolia/releases).
+1. Laden Sie `Skanolia-Setup.exe` von der [Seite mit den Versionen](https://github.com/xakune/skanolia/releases/tag/v1.0.1).
 2. Öffnen Sie die Datei und klicken Sie auf „Install“.
 3. Lesen Sie die Bedingungen. Sie können eine Kopie speichern. Wenn Sie zustimmen, markieren Sie das Kästchen und klicken Sie auf **Continue**.
 4. Suchen Sie Skanolia im Startmenü.
